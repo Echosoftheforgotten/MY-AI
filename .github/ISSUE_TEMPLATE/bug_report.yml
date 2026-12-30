@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible issue in MY AI.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private memories, chat exports, personal information, or credentials. Use synthetic test data in examples and attachments.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: "Browser/version and operating system"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the training lab...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include redacted console messages. Never attach a real brain export or private conversation.

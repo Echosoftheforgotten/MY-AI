@@ -1,0 +1,6 @@
+# Preserve the existing Windows-style line endings of the single HTML application.
+/trainai.html text eol=crlf
+
+# Keep documentation and workflow files LF-normalized.
+*.md text eol=lf
+*.yml text eol=lf

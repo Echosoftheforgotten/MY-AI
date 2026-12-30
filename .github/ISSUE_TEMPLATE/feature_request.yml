@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to MY AI.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What user need does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Data, privacy, or accessibility considerations
+      description: Mention effects on existing brain data, import/export, keyboard use, or browser compatibility.

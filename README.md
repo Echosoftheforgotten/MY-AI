@@ -1,5 +1,6 @@
 # MY AI — Cognitive Training Lab
 
+**Copyright (c) 2026 MY AI. All rights reserved.**
 MY AI is a browser-based cognitive training and personal knowledge application. Its current single-page app combines a local cognitive engine with chat, training, knowledge and memory workflows.
 
 ## Run the application
